@@ -1,9 +1,7 @@
-.travis.yml
-.env
-
-/vendor
-
-.php-cs-fixer.dist.php
+.idea/
+vendor/
+node_modules/
+*.cacheixer.dist.php
 .php-cs.cache
 
 composer.json

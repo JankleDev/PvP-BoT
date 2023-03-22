@@ -3,6 +3,3 @@ vendor/
 node_modules/
 *.cacheixer.dist.php
 .php-cs.cache
-
-composer.json
-composer.lock

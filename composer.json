@@ -1,0 +1,28 @@
+{
+    "name": "jankledev/pvp-bot",
+    "description": "Ai controlled PvP BoT powered by State Machine and A*.",
+    "type": "project",
+    "require": {
+        "php": "^8.2"
+    },
+    "require-dev": {
+        "pocketmine/pocketmine-mp": "^4.0",
+        "phpstan/phpstan": "^1.4",
+        "friendsofphp/php-cs-fixer": "^3.5"
+    },
+    "config": {
+        "platform": {
+            "php": "8.2.4"
+        },
+        "sort-packages": true
+    },
+    "autoload": {
+        "psr-4": {
+            "PixyBoi\\": "src"
+        }
+    },
+    "scripts": {
+        "fix-cs": "@php ./vendor/bin/php-cs-fixer fix",
+        "analyse": "@php ./vendor/bin/phpstan analyse -c phpstan.neon.dist"
+    }
+}

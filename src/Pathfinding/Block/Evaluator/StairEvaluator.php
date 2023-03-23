@@ -12,9 +12,9 @@ declare(strict_types=1);
  *
  */
 
-namespace lib\Pathfinding\Block\Evaluator;
+namespace PixyBoi\Pathfinding\Block\Evaluator;
 
-use lib\pathfinding\path\node\BlockPathNode;
+use PixyBoi\Pathfinding\Path\Node\BlockPathNode;
 use pocketmine\block\Slab;
 use pocketmine\block\Stair;
 use pocketmine\world\World;

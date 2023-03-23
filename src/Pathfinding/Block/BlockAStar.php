@@ -12,15 +12,15 @@ declare(strict_types=1);
  *
  */
 
-namespace lib\Pathfinding\Block;
+namespace PixyBoi\Pathfinding\Block;
 
 use InvalidArgumentException;
-use lib\pathfinding\block\evaluator\IdentifierEvaluator;
-use lib\pathfinding\block\evaluator\StairEvaluator;
-use lib\pathfinding\path\BlockPath;
-use lib\pathfinding\path\node\BlockPathNode;
-use lib\pathfinding\path\node\TransitionType;
-use lib\pathfinding\path\node\weighted\SortedWeightedNodeList;
+use PixyBoi\Pathfinding\Block\Evaluator\IdentifierEvaluator;
+use PixyBoi\Pathfinding\Block\Evaluator\StairEvaluator;
+use PixyBoi\Pathfinding\Path\BlockPath;
+use PixyBoi\Pathfinding\Path\Node\BlockPathNode;
+use PixyBoi\Pathfinding\Path\Node\TransitionType;
+use PixyBoi\Pathfinding\Path\Node\Weighted\SortedWeightedNodeList;
 use pocketmine\block\Ladder;
 use pocketmine\math\Vector3;
 use pocketmine\world\Position;

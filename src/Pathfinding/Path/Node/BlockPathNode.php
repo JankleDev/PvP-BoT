@@ -12,7 +12,7 @@ declare(strict_types=1);
  *
  */
 
-namespace lib\Pathfinding\Path\Node;
+namespace PixyBoi\Pathfinding\Path\Node;
 
 use pocketmine\world\Position;
 use pocketmine\world\World;

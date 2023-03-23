@@ -12,9 +12,9 @@ declare(strict_types=1);
  *
  */
 
-namespace lib\Pathfinding\Path\Node\Weighted;
+namespace PixyBoi\Pathfinding\Path\Node\Weighted;
 
-use lib\pathfinding\path\node\BlockPathNode;
+use PixyBoi\Pathfinding\Path\Node\BlockPathNode;
 
 final class SortedWeightedNodeList
 {

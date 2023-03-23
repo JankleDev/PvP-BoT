@@ -12,15 +12,24 @@ declare(strict_types=1);
  *
  */
 
-namespace PixyBoi;
+namespace PixyBoi\Main;
 
-final class Loader extends PluginBase
+use PixyBoi\Main\EntityFactory;
+use PixyBoi\Main\Entity\Bot;
+use pocketmine\plugin\PluginBase;
+use pocketmine\event\Listener;
+use pocketmine\world\World;
+use pocketmine\nbt\tag\CompoundTag;
+use pocketmine\entity\Entity;
+use pocketmine\entity\Helper;
+
+class Loader extends PluginBase
 {
 	public function onEnable(): void
 	{
 		EntityFactory::register(
 			Bot::class,
-			static function (World $world, CompoundTag $nbt): Monster {
+			function (World $world, CompoundTag $nbt): Entity {
 				return new Bot(Helper::parseLocation($nbt, $world));
 			},
 			'AiPvpBot',

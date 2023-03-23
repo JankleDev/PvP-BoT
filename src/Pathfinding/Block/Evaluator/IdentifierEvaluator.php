@@ -12,7 +12,7 @@ declare(strict_types=1);
  *
  */
 
-namespace lib\Pathfinding\Block\Evaluator;
+namespace PixyBoi\Pathfinding\Block\Evaluator;
 
 use pocketmine\block\Block;
 use pocketmine\block\BlockLegacyIds;

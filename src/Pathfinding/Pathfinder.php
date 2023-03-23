@@ -9,14 +9,13 @@ declare(strict_types=1);
  *  / ___/ |/ / ___/ / _  / _ \/ /
  * /_/   |___/_/    /____/\___/_/
  *
- *
  */
 
-namespace lib\Pathfinding;
+namespace PixyBoi\Pathfinding;
 
 use Exception;
-use lib\pathfinding\block\BlockAStar;
-use lib\pathfinding\path\PathResult;
+use PixyBoi\Pathfinding\Block\BlockAStar;
+use PixyBoi\Pathfinding\Path\PathResult;
 use pocketmine\world\Position;
 
 final class Pathfinder

@@ -12,7 +12,7 @@ declare(strict_types=1);
  *
  */
 
-namespace Halfowl\StateMachine;
+namespace PixyBoi\StateMachine;
 
 use DomainException;
 use LengthException;

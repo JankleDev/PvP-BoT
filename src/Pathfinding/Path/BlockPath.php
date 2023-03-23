@@ -12,9 +12,9 @@ declare(strict_types=1);
  *
  */
 
-namespace lib\Pathfinding\Path;
+namespace PixyBoi\Pathfinding\Path;
 
-use lib\pathfinding\path\node\BlockPathNode;
+use PixyBoi\Pathfinding\Path\Node\BlockPathNode;
 
 final class BlockPath
 {

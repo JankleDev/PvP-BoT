@@ -12,7 +12,7 @@ declare(strict_types=1);
  *
  */
 
-namespace lib\Pathfinding\Path;
+namespace PixyBoi\Pathfinding\Path;
 
 final class PathResult
 {

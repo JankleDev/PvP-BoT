@@ -9,12 +9,11 @@ declare(strict_types=1);
  *  / ___/ |/ / ___/ / _  / _ \/ /
  * /_/   |___/_/    /____/\___/_/
  *
- *
  */
 
-namespace dum;
+namespace PixyBoi\Main\Entity;
 
-final class Main_Entity_Bot extends Living
+class Bot extends Living
 {
 	// TODO: implement Ai
 }

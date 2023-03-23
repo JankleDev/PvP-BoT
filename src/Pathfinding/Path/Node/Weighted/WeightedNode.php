@@ -12,7 +12,7 @@ declare(strict_types=1);
  *
  */
 
-namespace lib\Pathfinding\Path\Node\Weighted;
+namespace PixyBoi\Pathfinding\Path\Node\Weighted;
 
 interface WeightedNode
 {
